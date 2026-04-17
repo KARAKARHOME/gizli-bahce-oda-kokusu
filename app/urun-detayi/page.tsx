@@ -230,7 +230,7 @@ export default function ProductDetailPage() {
             </section>
 
             <section className="glass-effect rounded-3xl p-8 bg-gradient-to-br from-primary-600 via-accent-600 to-luxury-600 text-white text-center">
-              <h2 className="font-display text-3xl font-bold mb-4">Gizli Bahçe'yi Deneyin</h2>
+              <h2 className="font-display text-3xl font-bold mb-4">Gizli Bahçe&apos;yi Deneyin</h2>
               <p className="text-lg mb-6 opacity-90 max-w-2xl mx-auto">
                 Yaşam alanlarınıza <strong>doğanın büyüsünü</strong> taşıyan premium oda kokusu deneyimi
               </p>

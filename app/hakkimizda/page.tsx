@@ -25,7 +25,7 @@ export default function AboutPage() {
               <h2 className="font-display text-2xl font-bold mb-4 gradient-text">Markamızın Hikayesi</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
                 KARAKAR HOME ailesi olarak, <strong>ev dekorasyonu</strong> ve <u>koku deneyimi</u> alanında uzmanlaştık. 
-                Pendik İstanbul'daki merkezimizden Türkiye'nin dört bir yanına hizmet sunuyoruz.
+                Pendik İstanbul&apos;daki merkezimizden Türkiye&apos;nin dört bir yanına hizmet sunuyoruz.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
                 Gizli Bahçe serisi, <em>doğanın eşsiz kokularını</em> modern yaşam alanlarına taşıma vizyonuyla doğdu. 
